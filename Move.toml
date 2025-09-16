@@ -1,0 +1,16 @@
+[package]
+name = "Encrypted_Homework_Submission_Box"
+version = "1.0.0"
+authors = []
+
+[addresses]
+MyModule = "0x01ffc3c09ac24df65f793f348fb8ef5ceaa1ec6ef4eaa8f17086915661575f90"
+
+[dev-addresses]
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-framework.git"
+rev = "mainnet"
+subdir = "aptos-framework"
+
+[dev-dependencies]
